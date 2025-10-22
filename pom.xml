@@ -4,12 +4,12 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
-	<groupId>org.sigsa</groupId>
-	<artifactId>erp-pas</artifactId>
+	<groupId>org.sigsa-dhort</groupId>
+	<artifactId>erp-pas-dhort</artifactId>
 	<version>23.0.0</version>
 	<packaging>jar</packaging>
 
-	<name>sigsa</name>
+	<name>sigsa-dhort</name>
 	<description>SIGSA : Server /UAE </description>
 	<parent>
 		<groupId>org.joinfaces</groupId>
