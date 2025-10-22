@@ -1,0 +1,272 @@
+
+	
+---- LISTE DES DRDR DU SENEGAL---------------------------------------------------
+--PLAGE DE PK UTILISE - 10 à 50
+-----DRDR DAKAR------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (10, 'DAKAR', 'DIAMNIADIO', 1, 1, 1);
+--CONTACT DRDR & SDDR DAKAR	 
+--PRESIDENT DRDR
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (10, 'drdrdakar@orange.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '70 859 91 11 ', 'agriculture.gouv.sn');
+-----5 SDDR DE DAKAR
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (10, 'sddrrufisque@agriculture.gouv.sn', '33 843 23 43', '33 868 32 23', 'SDDR RUFISQUE', '77  652 39 89', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (101, 'sddrpikine@agriculture.gouv.sn', '33 843 23 43', '33 868 32 23', 'SDDR PIKINE', '77 914 27 46', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (102, 'sddrguediawaye@agriculture.gouv.sn', '33 843 23 43', '33 868 32 23', 'SDDR Guédiawaye', '77 652 22 68', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (103, 'sddrkeurmassar@agriculture.gouv.sn', '33 843 23 43', '33 868 32 23', 'SDDR Keur Masar', '77 714 02 32', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (104, 'sddrdakar@agriculture.gouv.sn', '33 843 23 43', '33 868 32 23', 'SDDR Dakar', '77 541 45 65', 'agriculture.gouv.sn');
+---
+
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (10, 1, '23091970', 'drdrdakar@orange.sn', 'Omar', 'Mbengue', '70 859 91 11',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (10, 'DRDR DR', now(), 'DRDR DAKAR', 'DRDR DE LA REGION DE DAKAR', 10, 10, 1, 10);
+--- SRDR DU DRDR DR DAKAR
+-----PRESIDENT SDDR
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (10, 'drdrdakar@orange.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '70 859 91 11', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (10, 'drdrdakar@orange.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '70 859 91 11', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (10, 'drdrdakar@orange.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '70 859 91 11', 'agriculture.gouv.sn');
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (10, 'drdrdakar@orange.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '70 859 91 11', 'agriculture.gouv.sn');
+
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (1, 'SDDRDK', now(), now(), 'SRDR DEPARTEMENT DAKAR', 'SRDR DAKAR', 10, 10, 10),
+		   (2, 'SDDRGD', now(), now(), 'SRDR DEPARTEMENT GUEDIAWAYE', 'SRDR GUEDIAWAYE', 10, 10, 10),
+		   (3, 'SDDRPK', now(), now(), 'SRDR DEPARTEMENT PIKINE', 'SRDR PIKINE', 10, 10, 10),
+		   (4, 'SDDRRF', now(), now(), 'SRDR DEPARTEMENT RUFISQUE', 'SRDR RUFISQUE', 10, 10, 10);
+
+Dakar	Omar MBENGUE                   70 859 91 11  drdrdakar@orange.sn;	
+
+		SDDR Rufisque	Mme Ndoye	77  652 39 89
+		SDDR Pikine	Mme Tall	77 914 27  46
+		SDDR Guédiawaye	Maguette DIA	77 652 22 68
+		SDDR Keur Masar	Bernabé DIATTA	77 714 02 32
+		SDDR Dakar	Agnes Manga	77 541 45 65		   	   
+
+	
+-----DRDR THIES------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (11, 'THIES', 'THIES', 41, 41, 13);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (11, 'drdrthies@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (11, 1, '23091970', 'fall@maer.gouv.sn', 'Isakha', 'Ndiaye', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (11, 'DRDR TH', now(), 'DRDR  THIES', 'DRDR DE LA REGION DE THIES', 11, 11, 13, 11);
+--- SDDR DU DRDR DR DAKAR
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (5, 'SDDRTH', now(), now(), 'SRDR DEPARTEMENT THIES', 'SRDR THIES', 11, 11, 11),
+		   (6, 'SDDRTV', now(), now(), 'SRDR DEPARTEMENT TIVAOUANE', 'SDDR TIVAOUANE', 11, 11, 11);
+
+		   	
+	
+-----DRDR DIOURBEL------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (12, 'DAKAR', 'DIAMNIADIO', 1, 5, 2);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (12, 'drdiourbel@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (12, 1, '23091970', 'fall@maer.gouv.sn', 'Mamour', 'Drame', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (13, 'DRDR DL', now(), 'DRDR DIOURBEL', 'DRDR DE LA REGION DE DIOURBEL', 12, 12, 2, 12);
+--- SDDR DU DRDR DR DIOURBEL
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (7, 'SDDRDL', now(), now(), 'SRDR DEPARTEMENT DIOURBEL', 'SRDR DIOURBEL', 11, 11, 13),
+		   (8, 'SDDRBA', now(), now(), 'SRDR DEPARTEMENT BAMBEY', ' SDDR BAMBEY', 12, 12, 13),
+		   (9, 'SDDRMB', now(), now(), 'SRDR DEPARTEMENT MBACKE', 'SDDR MBACKE', 12, 12, 13);
+		   
+
+
+-----DRDR LOUGA---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (13, 'LOUGA', 'LOUGA', 1, 24, 8);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (13, 'drlouga@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR DAKAR', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (13, 1, '23091970', 'fall@maer.gouv.sn', 'Mourtada', 'FAYE', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (14, 'DRDR LG', now(), 'DRDR LOUGA', 'DRDR DE LA REGION DE LOUGA', 13, 13, 8, 13);
+--- SDDR DU DRDR DR DIOURBEL
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (10, 'SDDRDL', now(), now(), 'SRDR DEPARTEMENT LOUGA', 'SRDR LOUGA', 13, 13, 14),
+		   (11, 'SDDRBA', now(), now(), 'SRDR DEPARTEMENT KEBEMER', ' SDDR KEBEMER', 13, 13, 14),
+		   (12, 'SDDRMB', now(), now(), 'SRDR DEPARTEMENT LINGUERE', 'SDDR LINGUERE', 13, 13, 14);
+		   
+
+-----DRDR FATICK---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (14, 'FATICK', 'FATICK', 1, 8, 3);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (14, 'drfatick@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR FATICK', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (14, 1, '23091970', 'fall@maer.gouv.sn', 'Ibrahima', 'SOCK', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (15, 'DRDR FT', now(), 'DRDR FATICK', 'DRDR DE LA REGION DE FATICK', 14, 14, 3, 14);
+--- SDDR DU DRDR DR FATICK
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (13, 'SDDRFT', now(), now(), 'SRDR DEPARTEMENT FATICK', 'SRDR FATICK', 14, 14, 15),
+		   (14, 'SDDRFO', now(), now(), 'SRDR DEPARTEMENT FOUNDIOUGNE', ' SDDR FOUNDIOUGNE', 14, 14, 15),
+		   (15, 'SDDRGO', now(), now(), 'SRDR DEPARTEMENT GOSSAS', 'SDDR GOSSAS', 14, 14, 15);
+		
+
+-----DRDR SAINT LOUIS---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (16, 'SAINT LOUIS', 'SAINT LOUIS', 1, 30, 10);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (16, 'drdrsaintlouis@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR SAINT LOUIS', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (16, 1, '23091970', 'fall@maer.gouv.sn', 'AWA', 'DIONE', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (17, 'DRDR SL', now(), 'DRDR SAINT LOUIS ', 'DRDR DE LA REGION SAINT LOUIS', 16, 16, 10, 16);
+--- SDDR DU DRDR DR FATICK
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (16, 'SDDRSL', now(), now(), 'SRDR DEPARTEMENT SAINT-LOUIS', 'SRDR SAINT-LOUIS', 16, 16, 17),
+		   (17, 'SDDRFO', now(), now(), 'SRDR DEPARTEMENT DAGANA', 'SDDR  DAGANA', 16, 16, 17),
+		   (18, 'SDDRGO', now(), now(), 'SRDR DEPARTEMENT PODOR', 'SDDR PODOR', 16, 16, 17);
+		
+		
+		
+-----DRDR KAOLACK---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (17, 'KAOLACK', 'MAKA NDIAYE', 1, 15, 5);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (17, 'drdrkaolack@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR KAOLACK', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (17, 1, '23091970', 'fall@maer.gouv.sn', 'CHEIKH', 'NDIAYE', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (18, 'DRDR KA', now(), 'DRDR KAOLACK', 'DRDR DE LA REGION DE KAOLACK', 17, 17, 5, 17);
+--- SDDR DU DRDR DR KAOLACK
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (19, 'SDDRKL', now(), now(), 'SRDR DEPARTEMENT KAOLACK', 'SRDR KAOLACK', 17, 17, 18),
+		   (20, 'SDDRFO', now(), now(), 'SRDR DEPARTEMENT NIORO', 'SRDR NIORO', 17, 17, 18),
+		   (21, 'SDDRGO', now(), now(), 'SRDR DEPARTEMENT GUINEGUINEO', 'SRDR GUINEGUINEO', 17, 17, 18);
+		
+				
+			
+-----DRDR KAFFRINE---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (18, ' Cité Millionnaire Parcelle  N°120 BP : 19 Kaffrine,  Sénégal', 'KAFFRINE', 134, 11, 4);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (18, 'drdrkaffrine@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR KAFFRINE', '(221) 77 554 15 46', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (18, 1, '23091970', 'fall@maer.gouv.sn', 'Ahmadou ', 'SALL', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (19, 'DRDR KF', now(), 'DRDR KAFFRINE', 'DRDR DE LA REGION DE KAFFRINE', 18, 18, 4, 18);
+--- SDDR DU DRDR DR KAOLACK
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (22, 'SDDRKF', now(), now(), 'SRDR DEPARTEMENT KAFFRINE', 'SRDR KAFFRINE', 18, 18, 19),
+		   (23, 'SDDRMB', now(), now(), 'SRDR DEPARTEMENT MBIRKILANE', 'SRDR MBIRKILANE', 18, 18, 19),
+		   (24, 'SDDRGO', now(), now(), 'SRDR DEPARTEMENT KOUNGHEUL', 'SRDR KOUNGHEUL', 18, 18, 19),
+		   (25, 'SDDRMH', now(), now(), 'SRDR DEPARTEMENT MALEM HODAR', 'SRDR MALEM HODAR', 18, 18, 19);
+		   
+				
+
+-----DRDR ZIGUINCHOR---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (19, 'ZIGUNCHOR', 'ZIGUINCHOR', 1, 43, 14);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (19, 'drdrziguinchor@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR ZIGUINCHOR', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (19, 1, '23091970', 'fall@maer.gouv.sn', 'NDEYE', 'SY', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (20, 'DRDR ZG', now(), 'DRDR ZIGUINCHOR', 'DRDR DE LA REGION DE ZIGUINCHOR', 19, 19, 14, 19);
+--- SDDR DU DRDR DR KAOLACK
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (26, 'SDDRZG', now(), now(), 'SRDR DEPARTEMENT ZIGUINCHOR', 'SRDR ZIGUINCHOR', 19, 19, 20),
+		   (27, 'SDDRBI', now(), now(), 'SRDR DEPARTEMENT BIGNONA', 'SRDR BIGNONA', 19, 19, 20),
+		   (28, 'SDDROU', now(), now(), 'SRDR DEPARTEMENT OUSSOUYE', 'SRDR OUSSOUYE', 19, 19, 20);
+					
+	
+-----DRDR KOLDA---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (20, 'KOLDA', 'KOLDA', 1, 18, 6);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (20, 'drdrkolda@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR KOLDA', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (20, 1, '23091970', 'fall@maer.gouv.sn', 'MAIMOUNA', 'DIOP', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (21, 'DRDR KL', now(), 'DRDR KOLDA', 'DRDR DE LA REGION DE KOLDA', 20, 20, 6, 20);
+--- SDDR DU DRDR DR KAOLACK
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (29, 'SDDRKL', now(), now(), 'SRDR DEPARTEMENT KOLDA', 'SRDR KOLDA', 20, 20, 21),
+		   (30, 'SDDRMY', now(), now(), 'SRDR DEPARTEMENT MEDINA YORO FOULAH', 'SRDR MEDINA YORO FOULAH', 20, 20, 21),
+		   (31, 'SDDRVE', now(), now(), 'SRDR DEPARTEMENT VELINGARA', 'SRDR VELINGARA', 20, 20, 21);
+		   
+	
+-----DRDR KEDOUGOU---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (21, 'KEDOUGOU', 'KEDOUGOU', 1, 21, 7);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (21, 'drdrkedougou@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR KEDOUGOU', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (21, 1, '23091970', 'fall@maer.gouv.sn', 'Mouhamadou', 'Fall', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (22, 'DRDR KD', now(), 'DRDR KEDOUGOU', 'DRDR DE LA REGION DE KEDOUGOU', 21, 21, 7, 21);
+--- SDDR DU DRDR DR K
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (32, 'SDDRKE', now(), now(), 'SRDR DEPARTEMENT KEDOUGOU', 'SRDR KEDOUGOU', 21, 21, 22),
+		   (33, 'SDDRSA', now(), now(), 'SRDR DEPARTEMENT SALEMATA', 'SRDR SALEMATA', 21, 21, 22),
+		   (34, 'SDDRSA', now(), now(), 'SRDR DEPARTEMENT SARAYA', 'SRDR SARAYA', 20, 21, 22);	
+	
+-----DRDR MATAM---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (22, 'MATAM', 'MATAM', 1, 27, 9);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (22, 'drdrmatam@gouv.agriculture.sn', '33 843 23 43', '33 868 32 23', 'DRDR MATAM', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (22, 1, '23091970', 'fall@maer.gouv.sn', 'BINTOU', 'CAMARA', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (23, 'DRDR MT', now(), 'DRDR MATAM', 'DRDR DE LA REGION DE MATAM', 22, 22, 9, 22);
+--- SDDR DU DRDR DR K
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (35, 'SDDRMA', now(), now(), 'SRDR DEPARTEMENT MATAM', 'SRDR MATAM', 21, 21, 23),
+		   (36, 'SDDRKA', now(), now(), 'SRDR DEPARTEMENT KANEL', 'SRDR KANEL', 21, 21, 23),
+		   (37, 'SDDRRF', now(), now(), 'SRDR DEPARTEMENT RANEROU FERLO', 'SRDR RANEROU FERLO', 20, 21, 23);	
+		   
+
+
+-----DRDR  TAMBA---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (23, 'TAMBA', 'TAMBA', 1, 36, 12);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (23, 'drdrtamba@gouv.agriculture.sn', '33 943 23 22', '33 868 32 23', 'DRDR TAMBA', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (23, 1, '23091970', 'fall@maer.gouv.sn', 'MATY', 'SYLLA', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (24, 'DRDR TM', now(), 'DRDR TAMBA', 'DRDR DE LA REGION TAMBA', 23, 23, 12, 23);
+--- SDDR DU DRDR DR K
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (38, 'SDDRTA', now(), now(), 'SRDR DEPARTEMENT TAMBACOUNDA', 'SRDR TAMBACOUNDA', 23, 23, 23),
+		   (39, 'SDDRKA', now(), now(), 'SRDR DEPARTEMENT BAKEL', 'SRDR BAKEL', 23, 23, 24),
+		   (40, 'SDDRGO', now(), now(), 'SRDR DEPARTEMENT GOUDIRY', 'SRDR GOUDIRY', 23, 23, 24),
+		   (41, 'SDDRKE', now(), now(), 'SRDR DEPARTEMENT KOUPENTOUM', 'SRDR RKOUPENTOUM', 23, 23, 24);	
+		
+	
+-----DRDR SEDHIOU---------------------------------------------------------------
+--ADRESSSE
+INSERT INTO public.adrs_adresse(adrs_id, libelle,  ville, commune_id, departement_id, regn_id) VALUES (24, 'SEDHIOU', 'SEDHIOU', 1, 43, 11);
+--CONTACT	
+INSERT INTO public.cont_contact(cont_id, courriel, fax, fixe, libelle, mobile, site_web) VALUES (24, 'drdakar@gouv.agriculture.sn', '33 943 13 11', '33 868 32 23', 'DRDR DAKAR', '77 531 11 90', 'agriculture.gouv.sn');
+--PRESIDENT DRDR
+INSERT INTO public.personne_physique( pph_id, sexe, date_naissance, email, nom,  prenom, numcni, telephone) VALUES (24, 1, '23091970', 'fall@maer.gouv.sn', 'BABOU', 'DIEDHIOU', '546566434554',  '77 543 34 54');
+INSERT INTO public.pgca_commission_drdr(id_drdr, codedrdr, date_ouverture, descriptif, nomdrdr, adrs_id, cont_id, regn_id, pph_id)
+	VALUES (25, 'DRDR SD', now(), 'DRDR SEDHIOU', 'DRDR DE LA REGION DE SEDHIOU', 24, 24, 11, 24);
+--- SDDR DU DRDR SEDHIOU
+	INSERT INTO public.pgca_commission_sddr(
+	id_srdr, codesrdr, date_derniere_modification, date_ouverture, descriptif, nomsrdr, adrs_id, cont_id, id_drdr)
+	VALUES (42, 'SDDRSE', now(), now(), 'SRDR DEPARTEMENT SEDHIOU', 'SRDR SEDHIOU', 24, 24, 25),
+		   (43, 'SDDRKA', now(), now(), 'SRDR DEPARTEMENT BOUNKILING', 'SRDR BOUNKILING', 24, 24, 25),
+		   (44, 'SDDRGO', now(), now(), 'SRDR DEPARTEMENT GOUDOMP', 'SRDR GOUDOMP', 24, 24, 25);
+
+	

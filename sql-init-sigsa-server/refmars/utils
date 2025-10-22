@@ -1,0 +1,63 @@
+-- DEFAULT CONTACT / PRESIDENT / TRESORIER ( AVOID NPE)  -- MAJ a faire par le USER à la connexion
+INSERT INTO public.personne_physique(pph_id, nom, prenom, sexe, email, telephone) VALUES (0, 'Non rensengné', 'Non rensengné', 'M', 'Non rensengné', 'Non rensengné');
+INSERT INTO public.cont_contact( cont_id, courriel, libelle, mobile, site_web) VALUES (0, 'contact@masae.sn', 'Non rensengné', 'Non rensengné', 'www.masae.sn');
+INSERT INTO public.adrs_adresse(adrs_id, libelle , commune_id, departement_id, regn_id) VALUES (0, 'Non renseignée', 1, 1, 1);
+INSERT INTO public.producteur( prod_id, adresse,  descriptif, email, libelle, num_numcni, num_tel, numero_prod, sexe, type_prod, adrs_id, cont_id) VALUES (0, 'Inconnue', 'Default', 'default@masae.sn', 'Default', '111111111111111', '775111111', 'DEFAULT', 'H', 1, 0, 0);
+--------------------
+
+SELECT * FROM public.producteur;
+SELECT * FROM public.cooperative;
+SELECT * FROM public.cooperative_membre;
+SELECT * FROM public.adrs_adresse;
+
+
+delete from public.cooperative_producteur;
+delete from public.cooperative;
+update public.cooperative set president = 0 , tresorier = 0;
+update public.cooperative  set  president = 0 , tresorier = 0 ,  contact = 0 where coop_id = 1;
+DROP SEQUENCE IF EXISTS public.hibernate_sequence;
+CREATE SEQUENCE IF NOT EXISTS public.hibernate_sequence    INCREMENT 2  START 2500  MINVALUE 2500 MAXVALUE 9223372036854775807   CACHE 1;
+
+
+----- DELECT PRODUCTEURProducteur; 
+delete from public.cooperative_membre;
+delete from public.producteur_personne;
+delete from public.cooperative;
+delete from public.producteur_biens_agricoles;
+delete from public.bien_agricole;
+delete from public.producteur;
+
+
+
+update public.cooperative  set  president = 0 , tresorier = 0 ,  contact = 0 , date_immatriculation = now(), date_modification = now() , adresse = 'Non renseigné';
+
+select * from public.cooperative;
+
+delete from public.cooperative;
+delete  from adrs_adresse where adrs_id between 199  and 236;
+
+
+/* CHECK
+select * from public.cooperative;
+select * from adrs_adresse;
+
+--Clean Cooperative FEBROMS
+delete  from adrs_adresse where adrs_id between 199  and 230;
+
+*/
+
+
+/*
+-------  INSERT DE 4936 PROUCTEURS DEPUIS LA BASE FEBROMAS
+--- CLEAN  BASE FEROBMAS
+delete from public.cont_contact where cont_id between 5000 and 9934;
+delete from public.adrs_adresse where adrs_id between 8000 and 12936;
+delete from public.personne_physique where pph_id between 5000 and 9934;
+
+update public.producteur set date_immatriculation = now();
+select * from public.producteur;
+select count(*) from public.producteur;
+--- VERIF
+select * from public.producteur_personne;
+*/
+
